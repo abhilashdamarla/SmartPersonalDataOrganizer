@@ -1,0 +1,44 @@
+[
+    {
+        "name": "Sai",
+        "age": "20",
+        "phone": "9876543210",
+        "email": "sai@gmail.com",
+        "city": "Vijayawada"
+    },
+    {
+        "name": "Ravi",
+        "age": "22",
+        "phone": "9123456789",
+        "email": "ravi@gmail.com",
+        "city": "Hyderabad"
+    },
+    {
+        "name": "abhi",
+        "age": "26",
+        "phone": "5674578843",
+        "email": "abhi@gmail.com",
+        "city": "guntur"
+    },
+    {
+        "name": "sunny",
+        "age": "18",
+        "phone": "87383937743",
+        "email": "sunny@123",
+        "city": "guntur"
+    },
+    {
+        "name": "sai teja",
+        "age": "18",
+        "phone": "3456787653",
+        "email": "saiteja@gmail.com",
+        "city": "guntur"
+    },
+    {
+        "name": "Akshay Damarla",
+        "age": "20",
+        "phone": "1234567890",
+        "email": "akshaydamarla1@gmail.com",
+        "city": "Mangalagiri"
+    }
+]
